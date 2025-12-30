@@ -1,0 +1,12 @@
+[
+  { "id": 1, "name": "John Doe", "role": "User" },
+  { "id": 2, "name": "Jane Smith", "role": "Admin" },
+  { "id": 3, "name": "Peter Jones", "role": "User" },
+  { "id": 4, "name": "Emily Johnson", "role": "User" },
+  { "id": 5, "name": "Michael Brown", "role": "Admin" },
+  { "id": 6, "name": "Sarah Wilson", "role": "User" },
+  { "id": 7, "name": "David Miller", "role": "Moderator" },
+  { "id": 8, "name": "Olivia Davis", "role": "User" },
+  { "id": 9, "name": "James Anderson", "role": "Admin" },
+  { "id": 10, "name": "Sophia Taylor", "role": "User" }
+]
